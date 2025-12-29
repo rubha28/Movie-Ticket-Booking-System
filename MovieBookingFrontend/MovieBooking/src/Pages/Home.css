@@ -1,0 +1,68 @@
+.home-container {
+  height: 100vh;
+  /* background-image: url("../assets/movieTheater.jpg"); */
+  background-image: url("../assets/movie-bg.jpg");
+  /* background-image: url("../assets/MoviePic.png"); */
+  /* background-image: url("../assets/home-image.png"); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Dark overlay for readability */
+.home-overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65); /* dark cinematic overlay */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.home-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.home-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.home-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e50914; /* Netflix red */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #b20710;
+}
+
+.home-container {
+  filter: blur(0px);
+}
+
+.home-overlay h1 {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,101 @@
+/* Page wrapper */
+.allshows-page {
+  min-height: 100vh;
+  padding: 50px 80px;
+  background: radial-gradient(circle at top, #0f2027, #000000);
+  font-family: "Segoe UI", sans-serif;
+  color: #ffffff;
+}
+
+/* Main title */
+.main-title {
+  text-align: center;
+  font-size: 42px;
+  letter-spacing: 3px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ffcc70, #ff8177);
+  --webkit-background-clip: text;
+  --webkit-text-fill-color: transparent;
+}
+
+/* Container */
+.shows-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Each show card */
+.show-card {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 14px;
+  padding: 30px 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.show-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(255, 204, 112, 0.25);
+}
+
+/* Text inside card */
+.show-card p {
+  font-size: 17px;
+  margin: 8px 0;
+  color: #f1f1f1;
+}
+
+/* Highlight labels */
+.show-card strong {
+  color: #ffcc70;
+  font-weight: 600;
+}
+
+/* Price highlight */
+.show-card .price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #00e676;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .allshows-page {
+    padding: 30px 20px;
+  }
+
+  .main-title {
+    font-size: 32px;
+  }
+
+  .show-card {
+    padding: 20px;
+  }
+}
+
+
+.movie-name {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.movie-name span {
+  color: #ffcc70;
+}
+
+.show-format {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.show-format span {
+  color: #ffcc70;
+}

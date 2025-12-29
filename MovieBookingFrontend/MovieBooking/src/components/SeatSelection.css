@@ -1,0 +1,56 @@
+.seat-page {
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+.screen {
+  background: #ccc;
+  color: black;
+  padding: 10px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.seat {
+  background: #2ecc71;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.seat.booked {
+  background: #7f8c8d;
+  cursor: not-allowed;
+}
+
+.seat.selected {
+  background: #e74c3c;
+}
+
+.confirm-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #e50914;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.confirm-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}

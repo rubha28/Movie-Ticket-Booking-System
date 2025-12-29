@@ -1,0 +1,112 @@
+.booking-page {
+  padding: 20px;
+  background: #0c85ff;
+  min-height: 100vh;
+}
+
+.back-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-image:url("/assets/Background-image.png");
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: aqua;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  font-size: 16px;
+}
+
+/* CARD */
+.booking-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0 4px 12px rgba(197, 183, 183, 0.08);
+}
+
+/* HEADER */
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-header h3 {
+  margin: 0;
+}
+
+/* STATUS */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.confirmed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* BODY */
+.booking-body {
+  margin-top: 12px;
+}
+
+.booking-body p {
+  margin: 6px 0;
+  color: #374151;
+}
+
+/* FOOTER */
+.booking-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.amount {
+  font-size: 20px;
+  font-weight: bold;
+  color: #16a34a;
+}
+
+.ticket-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.ticket-btn:hover {
+  background: #1d4ed8;
+}
+
+.ticket-btn.disabled {
+  background-color: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* .page-title{ 
+  color: white;
+} */

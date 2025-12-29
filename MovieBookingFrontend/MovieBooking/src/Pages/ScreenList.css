@@ -1,0 +1,94 @@
+.screen-container {
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.screen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.screen-card {
+  background: #88C6ED;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.screen-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.screen-header h2 {
+  font-size: 22px;
+}
+
+.theater-badge {
+  background: #394BA0;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.seat-info {
+  margin: 20px 0;
+}
+
+.seat-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.seat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+.location {
+  font-size: 14px;
+  color: #555;
+}
+
+.address {
+  font-size: 13px;
+  color: #777;
+}
+
+.view-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #1f2937;
+}
+
+.h1{
+   color: black;
+}

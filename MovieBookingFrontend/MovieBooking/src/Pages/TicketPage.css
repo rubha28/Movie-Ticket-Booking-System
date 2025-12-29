@@ -1,0 +1,90 @@
+.ticket-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.ticket-card {
+  width: 360px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+/* HEADER */
+.ticket-header {
+  display: flex;
+  padding: 16px;
+}
+
+.movie-poster {
+  width: 80px;
+  height: 120px;
+  /* border-radius: 8px; */
+  object-fit: cover;
+}
+
+.movie-info {
+  margin-left: 12px;
+   opacity: 1; 
+}
+
+.movie-info h2 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #111;  
+  opacity: 1; 
+}
+
+.movie-info p {
+  font-size: 12px;
+  color: gray;
+  line-height: 1.4;
+  color: #555;
+}
+
+/* QR SECTION */
+.ticket-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-top: 1px dashed #ccc;
+  border-bottom: 1px dashed #ccc;
+  gap: 12px;
+}
+
+.seat-info p {
+  font-size: 12px;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+/* FOOTER */
+.ticket-footer {
+  padding: 16px;
+}
+
+.amount {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.venue-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f84464;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.venue-btn:hover {
+  background: #e63a57;
+}
